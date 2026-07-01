@@ -57,6 +57,9 @@ class MainScreen extends StatelessWidget {
                 },
               );
             }
+            if (state is ErrorState) {
+              return Center(child: SnackBar(content: Text("Try Again!")));
+            }
             return SizedBox();
           },
         ),

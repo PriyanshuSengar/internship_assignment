@@ -2,7 +2,9 @@ import 'package:internship_assignment/model/bloc/api_model.dart';
 
 abstract class ApiState {}
 
-class LoadingState extends ApiState {}
+class LoadingState extends ApiState {
+  
+}
 
 class ErrorState extends ApiState {
   final String message;
